@@ -39,6 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     
     'especialidades',
+    'tipo_prestadores',
+    'prestadores',
 ]
 
 MIDDLEWARE = [
